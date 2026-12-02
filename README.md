@@ -112,7 +112,6 @@ Make sure you have these installed:
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/linklabour.git
-cd linklabour
 ```
 
 ---
